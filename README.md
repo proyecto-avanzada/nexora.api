@@ -299,3 +299,4 @@ git checkout -- ruta/del/archivo.ts
 - [ ] No subí archivos `.env`, credenciales, `console.log` innecesarios ni código muerto.
 - [ ] Asigné al menos a **1 compañero** en `Reviewers`.
 - [ ] Entiendo al 100 % el código que estoy subiendo y puedo explicarlo en sustentación.
+
